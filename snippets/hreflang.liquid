@@ -1,0 +1,21 @@
+{%- liquid 
+    assign storeUK = 'https://brotherandkin.com'
+    assign storeUS = 'https://us.brotherandkin.com'
+    assign storeEU = 'https://eu.brotherandkin.com'
+-%}
+{% if shop.domain contains "brotherandkin-us" or shop.domain contains 'us.brotherandkin' %} 
+    <link rel="alternate" href="{{canonical_url | replace: storeUS, storeUK }}" hreflang="en-GB" />
+    <link rel="alternate" href="{{canonical_url}}" hreflang="en-US" />
+    <link rel="alternate" href="{{canonical_url | replace: storeUS, storeEU }}" hreflang="en" />
+    <link rel="alternate" href="{{canonical_url | replace: storeUS, storeUK }}" hreflang="x-default" />
+{% elsif shop.domain contains "brotherandkin-eu" or shop.domain contains 'eu.brotherandkin' %} 
+    <link rel="alternate" href="{{canonical_url | replace: storeEU, storeUK }}" hreflang="en-GB" />
+    <link rel="alternate" href="{{canonical_url | replace: storeEU, storeUS }}" hreflang="en-US" />
+    <link rel="alternate" href="{{canonical_url }}" hreflang="en" />
+    <link rel="alternate" href="{{canonical_url | replace: storeEU, storeUK }}" hreflang="x-default" />
+{% else %}
+    <link rel="alternate" href="{{canonical_url }}" hreflang="en-GB" />
+    <link rel="alternate" href="{{canonical_url | replace: storeUK, storeUS }}" hreflang="en-US" />
+    <link rel="alternate" href="{{canonical_url | replace: storeUK, storeEU }}" hreflang="en" />
+    <link rel="alternate" href="{{canonical_url }}" hreflang="x-default" />
+{% endif %}

@@ -1,0 +1,94 @@
+{% if localization.available_countries.size > 1 %}
+  <localization-form>
+    {% form 'localization' %}
+      <div class="disclosure">
+        <button type="button" class="disclosure__button" aria-expanded="false" aria-controls="CountryList">
+          {{ localization.country.name }} ({{ localization.country.currency.iso_code }} {{ localization.country.currency.symbol }})
+
+          <svg aria-hidden="true" focusable="false" role="presentation" class="icon icon-caret" viewBox="0 0 10 6">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor">
+          </svg>
+        </button>
+
+        <ul id="" role="list" class="CountryList disclosure__list" hidden>
+          {% for country in localization.available_countries %}
+            <li class="disclosure__item" tabindex="-1">
+              <a href="#"{% if country.iso_code == localization.country.iso_code %} aria-current="true"{% endif %} data-value="{{ country.iso_code }}">
+                {{ country.name }} ({{ country.currency.iso_code }} {{ country.currency.symbol }})
+              </a>
+            </li>
+          {% endfor %}
+        </ul>
+
+        <input type="hidden" name="country_code" value="{{ localization.country.iso_code }}">
+      </div>
+    {% endform %}
+  </localization-form>
+      <style>
+      .disclosure__button{
+      	background-color: transparent;
+    	border: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        gap: 5px;
+        border-bottom: 3px solid #f3f3f3;
+      }
+      .disclosure__button .icon{ width:12px; }
+      
+      .CountryList {
+        width: 100%;
+        max-width: 400px;
+        max-height: 20dvh;
+        margin-left: 0px;
+        margin-top: 5px;
+        padding: 0;
+        position: relative;
+        background-color: white;
+        overflow-y: scroll;
+        scrollbar-color: #e4e4e4;
+        scrollbar-width: thin;
+      }
+
+      .CountryList li{ 
+        display: block !important; 
+        padding: 10px; 
+        width: 100%;
+      }
+
+      .CountryList li a {
+        color: #212121;
+        width: 100%;
+        display: block;
+      }
+       .CountryList li:hover{
+         background: #f3f3f3;
+       }
+
+      .CountryList li a:hover {
+        color: #000000 !important;
+      }
+      ::-webkit-scrollbar {
+      width: 12px;
+      height: 12px;
+      }
+
+      ::-webkit-scrollbar-track {
+      background: #f5f5f5;
+      border-radius: 10px;
+      }
+
+      ::-webkit-scrollbar-thumb {
+      border-radius: 10px;
+      background: #ccc;  
+      }
+
+      ::-webkit-scrollbar-thumb:hover {
+      background: #999;  
+      }
+      /* mobile nav */
+      .mobile-navigation .disclosure__item{ width:100%!important; padding-left:0; }
+      .mobile-navigation .disclosure__button{ padding-left: 0px; }
+    </style>
+{% endif %}

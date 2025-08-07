@@ -1,0 +1,68 @@
+@font-face {
+  font-family: Catamaran;
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("//brotherandkin.com/cdn/fonts/catamaran/catamaran_n4.e84045be8cd3d4914a3d5046417b639b53601e03.woff2?h1=YnJvdGhlcmFuZGtpbi5jb20&h2=YnJvdGhlci1hbmQta2luLmFjY291bnQubXlzaG9waWZ5LmNvbQ&hmac=9a3568a36b8e640d120720bbbcc8932613c80aefae0cdc79729b5f8ea1711ebc") format("woff2"),
+       url("//brotherandkin.com/cdn/fonts/catamaran/catamaran_n4.5365680d338b8fc183023a5abb3d544296988f08.woff?h1=YnJvdGhlcmFuZGtpbi5jb20&h2=YnJvdGhlci1hbmQta2luLmFjY291bnQubXlzaG9waWZ5LmNvbQ&hmac=ace39962197ba9a7c922246eeefb0f6f380df0a838396171a56f10956292ac5c") format("woff");
+}
+
+@font-face {
+  font-family: Montserrat;
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("//brotherandkin.com/cdn/fonts/montserrat/montserrat_n4.1d581f6d4bf1a97f4cbc0b88b933bc136d38d178.woff2?h1=YnJvdGhlcmFuZGtpbi5jb20&h2=YnJvdGhlci1hbmQta2luLmFjY291bnQubXlzaG9waWZ5LmNvbQ&hmac=541c50ee2350dacd582aad6231b329e111c4810b491bc052982281ed2877ee68") format("woff2"),
+       url("//brotherandkin.com/cdn/fonts/montserrat/montserrat_n4.cfce41a967758ce5a9b7d48daeb5b028fd977a9b.woff?h1=YnJvdGhlcmFuZGtpbi5jb20&h2=YnJvdGhlci1hbmQta2luLmFjY291bnQubXlzaG9waWZ5LmNvbQ&hmac=1fd97a4f1092c3bd95b9e9d9c9be809223a655495f0582f027ab278c4a407e97") format("woff");
+}
+
+
+
+  @font-face {
+  font-family: Catamaran;
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: url("//brotherandkin.com/cdn/fonts/catamaran/catamaran_n5.da35343100ae82e360f1a89433e3f73e64b3301a.woff2?h1=YnJvdGhlcmFuZGtpbi5jb20&h2=YnJvdGhlci1hbmQta2luLmFjY291bnQubXlzaG9waWZ5LmNvbQ&hmac=dcf3b333e0e4f246e2cb0a7a7276cc3a2cde6fe2645fcca1782f4ffa398b50f1") format("woff2"),
+       url("//brotherandkin.com/cdn/fonts/catamaran/catamaran_n5.05e9e870a15b7c3f8fd559866450c3461f2c0893.woff?h1=YnJvdGhlcmFuZGtpbi5jb20&h2=YnJvdGhlci1hbmQta2luLmFjY291bnQubXlzaG9waWZ5LmNvbQ&hmac=8783cce600f3d1d034a3ebc5cbd98cf6bd8e7f2e01566c6a580b1d5307841315") format("woff");
+}
+
+
+
+
+  @font-face {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: url("//brotherandkin.com/cdn/fonts/montserrat/montserrat_n5.e72d00d31ae5399d260a80ec70322c62c1819762.woff2?h1=YnJvdGhlcmFuZGtpbi5jb20&h2=YnJvdGhlci1hbmQta2luLmFjY291bnQubXlzaG9waWZ5LmNvbQ&hmac=6f5f5890adbe6f3d311fd8123bff5f4b679b3c3f9fec73fb7552949196c9cc39") format("woff2"),
+       url("//brotherandkin.com/cdn/fonts/montserrat/montserrat_n5.18a018b6c83e89030c5d70a6d4c02c969f228500.woff?h1=YnJvdGhlcmFuZGtpbi5jb20&h2=YnJvdGhlci1hbmQta2luLmFjY291bnQubXlzaG9waWZ5LmNvbQ&hmac=4b0f9d5c59d9c841e80d3aeceddb397a917db60adf9b4098fa51e1c628950f14") format("woff");
+}
+
+
+
+
+
+
+
+  @font-face {
+  font-family: Montserrat;
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  src: url("//brotherandkin.com/cdn/fonts/montserrat/montserrat_i4.ae02483b3d5e8777d0d4a4ccf396482c364d8955.woff2?h1=YnJvdGhlcmFuZGtpbi5jb20&h2=YnJvdGhlci1hbmQta2luLmFjY291bnQubXlzaG9waWZ5LmNvbQ&hmac=c91bb92d35defd3b8a05e328b3162ae2575f73c0ab5a22c2b2656bbeab423c53") format("woff2"),
+       url("//brotherandkin.com/cdn/fonts/montserrat/montserrat_i4.ba28d1a04ec09448de486d83c63235903dfc0af8.woff?h1=YnJvdGhlcmFuZGtpbi5jb20&h2=YnJvdGhlci1hbmQta2luLmFjY291bnQubXlzaG9waWZ5LmNvbQ&hmac=4c5276e65a20aa0fcc7cf83562dfa84d9f4147e0c8d45f9ecd5147593cc746f1") format("woff");
+}
+
+
+
+
+  @font-face {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+  src: url("//brotherandkin.com/cdn/fonts/montserrat/montserrat_i5.3a4750a300f30824a43384268712b76e0a04be8c.woff2?h1=YnJvdGhlcmFuZGtpbi5jb20&h2=YnJvdGhlci1hbmQta2luLmFjY291bnQubXlzaG9waWZ5LmNvbQ&hmac=c9142696b539e7cb2c855600ba5cedcff8ab0ff18312066b5454b0fe170c60f3") format("woff2"),
+       url("//brotherandkin.com/cdn/fonts/montserrat/montserrat_i5.3c586d8884de1ac5627138711567f5b454adbef8.woff?h1=YnJvdGhlcmFuZGtpbi5jb20&h2=YnJvdGhlci1hbmQta2luLmFjY291bnQubXlzaG9waWZ5LmNvbQ&hmac=24e8e1351ae8cb72932b789e7ecc7d3c72f158b6342eab0e80736a939459fe39") format("woff");
+}
+
